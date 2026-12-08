@@ -1,16 +1,4 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Daily Car Tips</title>
-<style>
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:40px 16px;line-height:1.6;color:#1a1a1a;background:#fff}
-  h1{margin-bottom:4px} .tag{color:#666;margin-top:0}
-  a{color:#0b57d0}
-  footer{margin-top:48px;font-size:14px;color:#666}
-</style>
-</head>
+
 <body>
   <h1>Daily Car Tips</h1>
   <p class="tag">One short, practical car tip every day.</p>
